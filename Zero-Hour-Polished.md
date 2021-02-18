@@ -173,10 +173,10 @@ The game's called "Zero Hour", because everything was put together at the last m
 
 ### World Builder Category Fixes
 
-- Spectre Hardpoints Listed Under Normal China In World Builder
+- Spectre Hardpoints Listed Under Vanilla China In World Builder
 - Infantry General Gattling Tank Listed Under Tank General In World Builder
 - Infantry General Gattling Tanks Start As Veteran
-- Tank Airfield Listed Under Normal China In World Builder
+- Tank Airfield Listed Under Vanilla China In World Builder
 - Non-vanilla USA Hellfire Drones Use Scout Drone Model
 
 ### Minor Code Cleanup
