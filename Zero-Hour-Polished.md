@@ -27,7 +27,7 @@ The game's called "Zero Hour", because everything was put together at the last m
 
 ### Unit AI Fixes
 
-- Flashbangs Cannot Target Stinger Sites
+- Flashbangs Couldn't Target Stinger Sites
 - Humvees Without TOW Missiles Upgrade Freeze When Attack Moving Into Airborne Targets
 - Avengers Turn Chassis When Turret Is Aiming At Airborne Target
 - Non-vanilla USA Avengers Attempt To Retaliate With Their Blue Laser
