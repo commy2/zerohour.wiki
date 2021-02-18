@@ -53,8 +53,8 @@ The game's called "Zero Hour", because everything was put together at the last m
 - Mini-Gunner Has Broken Squish Detection
 - Emperor Overlord Incompatible With Subliminal Messaging
 - Toxin RPG-Soldier Shoots Stinger Missiles
-- Demo Terrorist Does Not Explode When Crushed, Burned Or Blown Up
-- Toxin Terrorist Does Extra Damage Before Anthrax Gamma Upgrade
+- Demo General Terrorist Does Not Explode When Crushed, Burned Or Blown Up
+- Toxin General Terrorist Does Extra Damage Before Anthrax Gamma Upgrade
 - Veteran Quad Cannons Deal Less Damage When Scrapped
 - Car Bomb May Bug Out And Be Unable To Attack
 - Stealth General Fake Arms Dealer Missing Camo Netting Upgrade Icon
