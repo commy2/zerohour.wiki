@@ -189,7 +189,7 @@ The game's called "Zero Hour", because everything was put together at the last m
 ### Changes That Are Not Bugfixes
 
 - Build-Times Are Now Displayed In All Tooltips
-- Microwave Tank Now Resistant To RPGs
+- Microwave Tank Is Now More Resistant To RPGs
 - Aurora And Carpet Bomb Model Was Extremely Low Poly
 - China Dozer Movement Behavior
 - Overlord Now Takes 5 Slots Inside Helix (Up From 3)
