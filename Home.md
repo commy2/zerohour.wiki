@@ -4,6 +4,8 @@ The game's called "Zero Hour", because everything was put together at the last m
 
 ### Fixed Exploits
 
+<details><summary>Click to open<summary>
+
 - Scud-Bug
 - Extended Range Exploit
 - Microwave-Supply Drop Zone-Bug
@@ -11,6 +13,8 @@ The game's called "Zero Hour", because everything was put together at the last m
 - Stinger Site Can Double Fire
 - Base Defense Scaffolds Set Off Demo Traps
 - GPS Scrambled Rangers And Red Guards Remain Stealthed While Capturing Buildings
+
+</details>
 
 ### Quality Of Life Changes
 
@@ -64,8 +68,6 @@ The game's called "Zero Hour", because everything was put together at the last m
 
 ### Minor Gameplay Bugfixes
 
-- Super Weapon And Laser General Drone Upgrade Incompatibility
-- Detached Floating Object Orbits Avenger Model When Moving
 - Destroyed Particle Cannons Spawn Wrong Ranger Type
 - Paradrop Ability Spawns Wrong Ranger Type
 - Some Chinooks Collect Slower Than Others
@@ -74,11 +76,11 @@ The game's called "Zero Hour", because everything was put together at the last m
 - Air Force General MOAB B2-Bomber Lacks Point Defense Laser
 - B2 Carpet Bomber Has Extremely Tight Turn Radius
 - Fire Base Shoots At Awkward Angle
-- Vehicles Can Shoot Out Of Combat Chinook
+- Vehicles Can Shoot Out Of Combat Chinooks
 - Aurora Alpha Fuel Air Explosion May Trigger Before Bomb Hits
 - Supply Truck Has Extremely Low Mass
 - Flashbangs Can Clear Mines
-- Early And Nuke Carpet Bomber Unavailable While Controlling Mixed Sub Faction Command Centers
+- Early And Nuke Carpet Bomber Unavailable While Controlling Mixed Sub-Faction Command Centers
 - Tactical Nuke Mig Upgrade Not Buildable While Low On Power
 - Speaker Tower Sufficient For Player Survival
 - GLA Base Defense Hole Sufficient For Player Survival
@@ -87,7 +89,7 @@ The game's called "Zero Hour", because everything was put together at the last m
 - Jarmen Kell Can Snipe Landed Chinooks And Helixes
 - Crushing Marauder With Overlord Creates Indestructible Wreck
 - Demo General Battle Bus Is Deleted Without Dealing Damage When Suicided
-- Demo General Combat Bike With Demolitions Upgrade Deals No Damage When General By Gamma Poison
+- Demo General Combat Bike With Demolitions Upgrade Deals No Damage When Destroyed By Gamma Poison
 - Demo General Scud Launcher With Demolitions Upgrade Deals Full Damage When Passively Destroyed
 - Demo RPG Troopers On A Combat Bike Fire Generic Missiles (No Red Smoke)
 - Toxin RPG Troopers On A Combat Bike Fire Generic Missiles (No Anthrax Trail)
@@ -99,6 +101,7 @@ The game's called "Zero Hour", because everything was put together at the last m
 
 ### Control Bar Command Button Fixes
 
+- USA Sub-Faction Drone Upgrades Shadow Each Other
 - Some Generals Power Buttons Disappear From Infantry And Nuke General Command Center After Land Mines Upgrade
 - Worker Has Disabled Suicide Button Before Demolitions Upgrade
 - Demo Charge Buttons Were Placed Differently On Jarmen Kell Than On Colonel Burton
@@ -107,9 +110,10 @@ The game's called "Zero Hour", because everything was put together at the last m
 
 ### Pure Audiovisual Bugfixes
 
-- Super Weapon General Particle Cannon Uses Some Blue Effects
 - Some Units Lack Voice Line When Ordered To Attack Airborne Units
 - Some American And Chinese Units Use GLA Death Scream When Gamma Poisoned
+- Super Weapon General Particle Cannon Uses Some Blue Effects
+- Detached Floating Object Orbits Avenger Model When Moving
 - Non-vanilla USA Pilots Are Missing Voice Lines When Garrisoning Buildings
 - Chem Suit Rangers Are Missing Hit Effects
 - Cargo Planes With Countermeasures Are Missing Hit Effects
@@ -184,36 +188,6 @@ The game's called "Zero Hour", because everything was put together at the last m
 - Nuke General Nuke Cannon Animation Handling Inconsistency
 - Spectre Animation Handling Inconsistencies Across Sub-Factions
 - Avenger Turret Inconsistencies
-
-### Single Player Factions Only Bugfixes
-
-```
-GLA02 Stealth General Vehicle Inconsistencies
-GLA02 Stealth General Infantry Inconsistencies
-GLA02 Stealth General Base Defense Inconsistencies
-GLA02 Stealth General Building Inconsistencies
-USA05 Tox General Vehicle Inconsistencies
-USA05 Tox General Infantry Inconsistencies
-USA05 Tox General Base Defense Inconsistencies
-USA05 Tox General Building Inconsistencies
-Boss Tomahawk Launcher Never Drops Scrap
-Boss Avenger Uses Paladin Move Sounds
-Boss General Has Conflicting Hotkeys
-Boss Patriot Battery Has Unique Stop Button Position
-Boss General Has Strange Selection Of Available Upgrades
-Boss Scud Storm Can Not Upgrade Neutron Mines
-Boss Infantry Inconsistencies
-Boss Helix Inconsistencies
-Boss Base Defense Inconsistencies
-Boss Avenger Inconsistencies
-Boss Sentry Drone Inconsistencies
-Boss King Raptor Inconsistencies
-Destroyed American Boss Buildings Spawn Wrong Ranger Type
-Boss Aurora Countermeasures Evasion Rate Is 50% Instead Of 30%
-Some Boss Infantry Units Lack Chemical Suits Upgrade Icon
-Some Paladins Missing Hellfire Drone Upgrade Icon
-Combat Bike Inconsistencies
-```
 
 ### Changes That Are Not Bugfixes
 
