@@ -4,8 +4,6 @@ The game's called "Zero Hour", because everything was put together at the last m
 
 ### Fixed Exploits
 
-<details><summary>Click to open<summary>
-
 - Scud-Bug
 - Extended Range Exploit
 - Microwave-Supply Drop Zone-Bug
@@ -13,8 +11,6 @@ The game's called "Zero Hour", because everything was put together at the last m
 - Stinger Site Can Double Fire
 - Base Defense Scaffolds Set Off Demo Traps
 - GPS Scrambled Rangers And Red Guards Remain Stealthed While Capturing Buildings
-
-</details>
 
 ### Quality Of Life Changes
 
