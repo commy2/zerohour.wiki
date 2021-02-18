@@ -37,7 +37,7 @@ The game's called "Zero Hour", because everything was put together at the last m
 - Gattling Helix Sometimes Fires At Airborne Targets
 - Demo Technicals Have To Recenter Turret To Suicide
 - Battle Busses With Passengers Freeze When Ordered To Attack Out Of Range Airborne Targets
-- Battle Busses Turns Chassis When Loaded Troops Are Ordered To Engage Airborne Units
+- Battle Busses Turn Chassis When Loaded Troops Are Ordered To Engage Airborne Units
 - Stinger Sites Automatically Engage Buildings
 - Dummy Weapons Cause Notifications And Hit Effects
 
