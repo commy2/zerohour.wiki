@@ -18,6 +18,7 @@ The game's called "Zero Hour", because everything was put together at the last m
 - Selecting Humvees And Ambulances No Longer Shadows Evacuate Button
 - Selecting Raptors And Migs No Longer Shadows Guard Air Button
 - Comanche Missiles Now Attempt To Follow Retreating Targets
+- Black Lotus No Longer Seleced By Q-Shortcut
 - Terrorist And Terror Bike Now Have Button To Suicide On The Spot
 - GLA Buildings Now Also Create Scrap
 - Hitting A Battle Bus In Hull Mode No Longer Causes The Screen To Shake
