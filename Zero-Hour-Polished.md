@@ -30,11 +30,11 @@ The game's called "Zero Hour", because everything was put together at the last m
 - Flashbangs Couldn't Target Stinger Sites
 - Humvees Without TOW Missiles Upgrade Freeze When Attack Moving Into Airborne Targets
 - Avengers Turn Chassis When Turret Is Aiming At Airborne Target
-- Non-vanilla USA Avengers Attempt To Retaliate With Their Blue Laser
+- Non-Vanilla USA Avengers Attempt To Retaliate With Their Blue Laser
 - Tank And Nuke Outposts Fail To Attack Buildings When Ordered
 - Overlords Turn Chassis When Gattling Cannon Is Aiming At Airborne Target
 - Nuke Cannons May Change Target On Their Own While Unpacking
-- Non-vanilla China ECM Tanks Automatically Engage Enemy Vehicles
+- Non-Vanilla China ECM Tanks Automatically Engage Enemy Vehicles
 - Gattling Helix Sometimes Fires At Airborne Targets
 - Demo Technicals Have To Recenter Turret To Suicide
 - Battle Busses With Passengers Freeze When Ordered To Attack Out Of Range Airborne Targets
