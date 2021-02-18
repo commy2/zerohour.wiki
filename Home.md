@@ -59,7 +59,7 @@ The game's called "Zero Hour", because everything was put together at the last m
 - Car Bomb May Bug Out And Be Unable To Attack
 - Stealth General Fake Arms Dealer Missing Camo Netting Upgrade Icon
 - Camo-Netted Palace Not Revealed When Garrisoned Troops Fire
-- Anthrax Beta Upgrade Reduces Area Of Effect Of Small Poison Clouds
+- Anthrax Beta Upgrade Decreases Area Of Effect Of Small Poison Clouds
 - Anthrax Gamma Upgrade Does Not Increase Poison Cloud Damage As Intended
 
 ### Minor Gameplay Bugfixes
