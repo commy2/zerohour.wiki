@@ -168,6 +168,7 @@ The game's called "Zero Hour", because everything was put together at the last m
 - Air Force And Super Weapon Spectre Tooltip Claims 4:00 Cooldown Instead Of True 3:00
 - Nuke Mig Tooltip Claims Unit Can Create Firestorms
 - Demo Rebel Ambush Tooltip Claims Wrong Amounts Of Rebels
+- Tox Rebel Ambush Tooltip Mentions Only Normal Rebels
 - Boss Nationalism Upgrade Changes Tooltip After Land Mines Upgrade
 
 ### World Builder Category Fixes
