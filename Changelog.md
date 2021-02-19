@@ -196,13 +196,16 @@ The game's called "Zero Hour", because everything was put together at the last m
 ### Changes That Are Not Bugfixes
 
 - Build-Times Are Now Displayed In All Tooltips
+- Air Force General Can Now Build Stealth Fighters In Non-Air Force Air Fields
 - Microwave Tank Is Now More Resistant To RPGs
 - Aurora And Carpet Bomb Model Was Extremely Low Poly
+- Nuke General Can Now Build Nuke Launchers In Vanilla-China And Infantry General War Factories
 - China Dozer Movement Behavior
 - Overlord Now Takes 5 Slots Inside Helix (Up From 3)
 - Uranium Shells Upgrade Makes Tanks Leave A Radiation Cloud
 - Upgrading Mig Weapons Reduced Reload Time
 - Speaker Tower Lacked Mine Upgrade
+- Stealth General Can Now Build Hijackers In Vanilla-GLA Barracks
 
 ```
 
