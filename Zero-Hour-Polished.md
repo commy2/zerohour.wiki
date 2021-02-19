@@ -71,8 +71,9 @@ The game's called "Zero Hour", because everything was put together at the last m
 - Air Force General Chinook And Combat Chinook Have Different PDL Ranges
 - Air Force General MOAB B2-Bomber Countermeasures Evasion Rate Is 50% Instead Of 30%
 - Air Force General MOAB B2-Bomber Lacks Point Defense Laser
-- B2 Carpet Bomber Has Extremely Tight Turn Radius
+- B2-Carpet Bomber Has Extremely Tight Turn Radius
 - Fire Base Shoots At Awkward Angle
+- Laser Turret Has 1 Extra Shot When Assisting Or Engaging Airborne Targets Than Intended
 - Vehicles Can Shoot Out Of Combat Chinooks
 - Aurora Alpha Fuel Air Explosion May Trigger Before Bomb Hits
 - Supply Truck Has Extremely Low Mass
@@ -107,8 +108,9 @@ The game's called "Zero Hour", because everything was put together at the last m
 
 ### Pure Audiovisual Bugfixes
 
-- Some Units Lack Voice Line When Ordered To Attack Airborne Units
+- Some Units Lack Voice Line When Ordered To Attack Airborne Targets
 - Some American And Chinese Units Use GLA Death Scream When Gamma Poisoned
+- Laser Turret Uses Different Laser Model And Sound When Assisting Or Engaging Airborne Targets
 - Super Weapon General Particle Cannon Uses Some Blue Effects
 - Detached Floating Object Orbits Avenger Model When Moving
 - Non-vanilla USA Pilots Are Missing Voice Lines When Garrisoning Buildings
