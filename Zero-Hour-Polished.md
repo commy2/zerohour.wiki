@@ -199,3 +199,34 @@ The game's called "Zero Hour", because everything was put together at the last m
 - Uranium Shells Upgrade Makes Tanks Leave A Radiation Cloud
 - Upgrading Mig Weapons Reduced Reload Time
 - Speaker Tower Lacked Mine Upgrade
+
+```
+
+Single Player Factions Only Bugfixes
+
+GLA02 Stealth General Vehicle Inconsistencies
+GLA02 Stealth General Infantry Inconsistencies
+GLA02 Stealth General Base Defense Inconsistencies
+GLA02 Stealth General Building Inconsistencies
+USA05 Tox General Vehicle Inconsistencies
+USA05 Tox General Infantry Inconsistencies
+USA05 Tox General Base Defense Inconsistencies
+USA05 Tox General Building Inconsistencies
+Boss Tomahawk Launcher Never Drops Scrap
+Boss Avenger Uses Paladin Move Sounds
+Boss General Has Conflicting Hotkeys
+Boss Patriot Battery Has Unique Stop Button Position
+Boss General Has Strange Selection Of Available Upgrades
+Boss Scud Storm Can Not Upgrade Neutron Mines
+Boss Infantry Inconsistencies
+Boss Helix Inconsistencies
+Boss Base Defense Inconsistencies
+Boss Avenger Inconsistencies
+Boss Sentry Drone Inconsistencies
+Boss King Raptor Inconsistencies
+Destroyed American Boss Buildings Spawn Wrong Ranger Type
+Boss Aurora Countermeasures Evasion Rate Is 50% Instead Of 30%
+Some Boss Infantry Units Lack Chemical Suits Upgrade Icon
+Some Paladins Missing Hellfire Drone Upgrade Icon
+Combat Bike Inconsistencies
+```
