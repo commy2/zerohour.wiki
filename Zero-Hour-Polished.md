@@ -20,6 +20,8 @@ The game's called "Zero Hour", because everything was put together at the last m
 - Comanche Missiles Now Attempt To Follow Retreating Targets
 - Reduced Lag When Patriot Batteries And Laser Turrets Data Link
 - Black Lotus No Longer Seleced By Q-Shortcut
+- Selecting Troop Crawlers No Longer Shadows Guard Button
+- Selecting Troop Crawlers And Listening Outposts No Longer Shadows Evacuate Button
 - Terrorist And Terror Bike Now Have Button To Suicide On The Spot
 - GLA Buildings Now Also Create Scrap
 - Hitting A Battle Bus In Hull Mode No Longer Causes The Screen To Shake
