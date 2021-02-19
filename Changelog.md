@@ -18,7 +18,6 @@ The game's called "Zero Hour", because everything was put together at the last m
 - Spy Drone No Longer Selected By Q-Shortcut
 - Selecting Humvees And Ambulances No Longer Shadows Evacuate Button
 - Selecting Raptors And Migs No Longer Shadows Guard Air Button
-- Comanche Missiles Now Attempt To Follow Retreating Targets
 - Reduced Lag When Patriot Batteries And Laser Turrets Data Link
 - Black Lotus No Longer Selected By Q-Shortcut
 - Selecting Troop Crawlers No Longer Shadows Guard Button
@@ -35,6 +34,8 @@ The game's called "Zero Hour", because everything was put together at the last m
 - Humvees Without TOW Missiles Upgrade Freeze When Attack Moving Into Airborne Targets
 - Avengers Turn Chassis When Turret Is Aiming At Airborne Target
 - Non-Vanilla USA Avengers Attempt To Retaliate With Their Blue Laser
+- Comanche Missiles Now Attempt To Follow Retreating Targets
+- China Dozer Went To Driving School
 - Tank And Nuke Outposts Fail To Attack Buildings When Ordered
 - Overlords Turn Chassis When Gattling Cannon Is Aiming At Airborne Target
 - Nuke Cannons May Change Target On Their Own While Unpacking
@@ -200,7 +201,6 @@ The game's called "Zero Hour", because everything was put together at the last m
 - Microwave Tank Is Now More Resistant To RPGs
 - Aurora And Carpet Bomb Model Was Extremely Low Poly
 - Nuke General Can Now Build Nuke Launchers In Vanilla-China And Infantry General War Factories
-- China Dozer Movement Behavior
 - Overlord Now Takes 5 Slots Inside Helix (Up From 3)
 - Uranium Shells Upgrade Makes Tanks Leave A Radiation Cloud
 - Upgrading Mig Weapons Reduced Reload Time
