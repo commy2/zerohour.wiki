@@ -8,6 +8,7 @@ The game's called "Zero Hour", because everything was put together at the last m
 - Extended Range Exploit
 - Microwave-Supply Drop Zone-Bug
 - Frenzy-Scan Bug
+- Nuke Cannons Start With Neutron Shells In Weapon Set
 - Stinger Site Can Double Fire
 - Base Defense Scaffolds Set Off Demo Traps
 - GPS Scrambled Rangers And Red Guards Remain Stealthed While Capturing Buildings
