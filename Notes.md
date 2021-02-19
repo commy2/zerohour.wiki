@@ -1,6 +1,7 @@
  ### Thoughts and some considered (rejected?) ideas
 
 - AFG Carpet Bomber at rank 3. 
+- AFG Generals Challenge can't use the Bomber in 1.04 anymore
 - Countermeasures is 37.5% dmg reduction. 25% is intended.
 - Marauder scrap 1 -> scrap 2 quadrupels ROF: double per barrel AND two barrels -> clearly a mistake
 - Paladin sucks. Marauder got range 150 -> 170 in ZH to compensate. Paladin should get the same
