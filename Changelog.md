@@ -4,7 +4,7 @@ The game's called "Zero Hour", because everything was put together at the last m
 
 ### Fixed Exploits
 
-- Scud-Bug
+- Scud-Bug (#1)
 - Extended Range Exploit
 - Microwave-Supply Drop Zone-Bug
 - Frenzy-Scan Bug
