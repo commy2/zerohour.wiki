@@ -6,3 +6,4 @@
 - Paladin sucks. PDL reload time is 1s. Avenger is 0.5s AND he has 2 of them. Buff Paladin 1000ms -> 750ms / 500ms ?
 - Fire Base doesn't require Power yet requires a Power Plant. It's more similar to the China Bunker, which itself requires a Barracks instead
 - Why do tanks give double xp when killed compared to other vehicles?
+- Infantry stunned when leaving Outpost
