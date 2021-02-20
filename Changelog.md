@@ -56,12 +56,15 @@ The game's called "Zero Hour", because everything was put together at the last m
 - [Air Force General Avenger Receives 30% More Damage From Jet Missiles](/commy2/zerohour/issues/33)
 - [Battle Drone Gains Double The Intended Bonus From Drone Armor](/commy2/zerohour/issues/64)
 - [King Raptor Missing Armor Bonus From Countermeasures Upgrade](/commy2/zerohour/issues/85)
+- [Countermeasures Reduce AA Gun Damage By 37.5% Instead Of The Intended 25%](/commy2/zerohour/issues/199)
 - [Mini-Gunner Has Broken Squish Detection](/commy2/zerohour/issues/7)
 - [Emperor Overlord Incompatible With Subliminal Messaging](/commy2/zerohour/issues/99)
 - [Toxin General RPG-Trooper Shoots Stinger Missiles](/commy2/zerohour/issues/141)
 - [Demo General Terrorist Does Not Explode When Crushed, Burned Or Blown Up](/commy2/zerohour/issues/28)
 - [Toxin General Terrorist Does Extra Damage Before Anthrax Gamma Upgrade](/commy2/zerohour/issues/17)
+- [Veteran Quad Cannons Double Their Rate Of Fire](/commy2/zerohour/issues/197)
 - [Veteran Quad Cannons Deal Less Damage When Scrapped](/commy2/zerohour/issues/53)
+- [Scrapping Up Marauders Twice Quadruples Their Rate Of Fire](/commy2/zerohour/issues/198)
 - [Car Bomb May Bug Out And Be Unable To Attack](/commy2/zerohour/issues/119)
 - [Stealth General Fake Arms Dealer Missing Camo Netting Upgrade Icon](/commy2/zerohour/issues/112)
 - [Camo-Netted Palace Not Revealed When Garrisoned Troops Fire](/commy2/zerohour/issues/9)
@@ -195,9 +198,11 @@ The game's called "Zero Hour", because everything was put together at the last m
 ### Changes That Are Not Bugfixes
 
 - Build-Times Are Now Displayed In All Tooltips
+- [Air Force General Gets Carpet Bomber At Rank 1](/commy2/zerohour/issues/200)
 - [Air Force General Can Now Build Stealth Fighters In Non-Air Force Air Fields](/commy2/zerohour/issues/196)
 - [Microwave Tank Is Now More Resistant To RPGs](/commy2/zerohour/issues/126)
 - [Aurora And Carpet Bomb Model Was Extremely Low Poly](/commy2/zerohour/issues/152)
+- [Fire Bases Require A Power Plant Despite Not Requiring Power](/commy2/zerohour/issues/201)
 - [Nuke General Can Now Build Nuke Launchers In Vanilla-China And Infantry General War Factories](/commy2/zerohour/issues/196)
 - [Overlord Now Takes 5 Slots Inside Helix (Up From 3)](/commy2/zerohour/issues/144)
 - [Uranium Shells Upgrade Makes Tanks Leave A Radiation Cloud](/commy2/zerohour/issues/151)
