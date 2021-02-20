@@ -33,7 +33,7 @@ The game's called "Zero Hour", because everything was put together at the last m
 - [Flashbangs Couldn't Target Stinger Sites](/commy2/zerohour/issues/113)
 - [Humvees Without TOW Missiles Upgrade Freeze When Attack Moving Into Airborne Targets](/commy2/zerohour/issues/173)
 - [Avenger Turns Chassis When Turret Is Aiming At Airborne Target](/commy2/zerohour/issues/74)
-- [Non-Vanilla USA Avenger Attempt To Retaliate With Their Blue Laser](/commy2/zerohour/issues/31)
+- [Non-Vanilla USA Avengers Attempt To Retaliate With Their Blue Laser](/commy2/zerohour/issues/31)
 - [Comanche Missiles Now Attempt To Follow Retreating Targets](/commy2/zerohour/issues/160)
 - [China Dozer Went To Driving School](/commy2/zerohour/issues/189)
 - [Tank And Nuke Outposts Fail To Attack Buildings When Ordered](/commy2/zerohour/issues/94)
