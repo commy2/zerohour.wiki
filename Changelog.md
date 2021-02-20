@@ -202,7 +202,7 @@ The game's called "Zero Hour", because everything was put together at the last m
 - [Air Force General Can Now Build Stealth Fighters In Non-Air Force Air Fields](/commy2/zerohour/issues/196)
 - [Microwave Tank Is Now More Resistant To RPGs](/commy2/zerohour/issues/126)
 - [Aurora And Carpet Bomb Model Was Extremely Low Poly](/commy2/zerohour/issues/152)
-- [Fire Bases Require A Power Plant Despite Not Requiring Power](/commy2/zerohour/issues/201)
+- [Fire Bases Requires A Barracks Instead Of A Power Plant](/commy2/zerohour/issues/201)
 - [Nuke General Can Now Build Nuke Launchers In Vanilla-China And Infantry General War Factories](/commy2/zerohour/issues/196)
 - [Overlord Now Takes 5 Slots Inside Helix (Up From 3)](/commy2/zerohour/issues/144)
 - [Uranium Shells Upgrade Makes Tanks Leave A Radiation Cloud](/commy2/zerohour/issues/151)
