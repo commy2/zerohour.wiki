@@ -51,8 +51,8 @@ The game's called "Zero Hour", because everything was put together at the last m
 
 - [Repair And Reinforcement Pads Reward XP When Killed](/commy2/zerohour/issues/128)
 - [Crusader Tanks Receive Composite Armor Twice](/commy2/zerohour/issues/62)
-- [Paladins And Microwaves Gain Slightly Less Than Intended From Composite Armor](/commy2/zerohour/issues/63)
-- [Non-vanilla USA Avengers Benefit From Composite Armor](/commy2/zerohour/issues/32)
+- [Paladins And Microwave Tanks Gain Slightly Less Than Intended From Composite Armor](/commy2/zerohour/issues/63)
+- [Non-Vanilla USA Avengers Benefit From Composite Armor](/commy2/zerohour/issues/32)
 - [Air Force General Avenger Receives 30% More Damage From Jet Missiles](/commy2/zerohour/issues/33)
 - [Battle Drone Gains Double The Intended Bonus From Drone Armor](/commy2/zerohour/issues/64)
 - [King Raptor Missing Armor Bonus From Countermeasures Upgrade](/commy2/zerohour/issues/85)
