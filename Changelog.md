@@ -113,40 +113,39 @@ The game's called "Zero Hour", because everything was put together at the last m
 
 ### Pure Audiovisual Bugfixes
 
-- Some Units Lack Voice Line When Ordered To Attack Airborne Targets
-- Some American And Chinese Units Use GLA Death Scream When Gamma Poisoned
-- Laser Turret Uses Different Laser Model And Sound When Assisting Or Engaging Airborne Targets
-- Super Weapon General Particle Cannon Uses Some Blue Effects
-- Detached Floating Object Orbits Avenger Model When Moving
-- Non-vanilla USA Pilots Are Missing Voice Lines When Garrisoning Buildings
-- Chem Suit Rangers Are Missing Hit Effects
-- Cargo Planes With Countermeasures Are Missing Hit Effects
-- Laser General Humvee Has Duplicated Infantry Enter And Exit Sound Effect
-- Damaged And Non-vanilla USA Sentry Drones Missing Their Move Start Sounds
-- Non-vanilla USA Microwave Tanks Use Humvee Move Start Sounds
-- Non-vanilla USA Fire Bases Use Patriot Sound Effect
-- Heroic Pathfinders Don't Use Red Tracers
-- Mini-Gunner Has Broken Sound And Fire Animation When Aiming At Airborne Targets
-- Vanilla China Outposts Missing Detection Effect
-- Vanilla China Troop Crawlers Missing Detection Effect
-- Tracer Emerges Below Jarmen Kell When Using Sniper Attack
-- Heroic Jarmen Kell Has Red Tracer For Sniper Attack But Not For Normal Attack
-- Jarmen Kell On A Bike Lacks Muzzle Flash Effect When Using Sniper Attack
-- Vanilla GLA Combat Bike Has Duplicated Death Scream
-- Vanilla GLA Battle Bus Is Missing Sound Effect When Power Sliding
-- Saboteur Body Disappears From Destroyed Combat Bike
-- Demo General Rebel Lacks Voice Line When Targetting Building With Booby Trap
-- Demo General Jarmen Kell Repeats Voice Line When Planting Timed Demo Charge
-- Demo General Anthrax Bomb Creates Upgraded Blue Poison Cloud
-- Demo General Infantry Play Terrorist Sound Effect When Killed
-- Demo General Vehicle Destruction Effect Glitches
-- Demo General Worker On Bike Missing Demo Generals Bike Destruction Effect
-- Demo General Rocket Buggy Loses Red Missile Detonation Effect After Buggy Ammo Upgrade
-- Stealth General Saboteur Uses Rebel Death Scream
-- Toxin Shells Lose Projectile Explosion Effect After Anthrax Beta Upgrade
-- Gamma Toxin Streams Create Green Particles When Clearing Buildings
-- Scud Storm Always Creates Green Particles When Firing
-- Stinger Site Lacks Muzzle Flash And Recoil Animation When Targeting Airborne Units
+- [Some Units Lack Voice Line When Ordered To Attack Airborne Targets](/commy2/zerohour/issues/181)
+- [Some American And Chinese Units Use GLA Death Scream When Gamma Poisoned](/commy2/zerohour/issues/105)
+- [Laser Turret Uses Different Laser Model And Sound When Assisting Or Engaging Airborne Targets](/commy2/zerohour/issues/193)
+- [Super Weapon General Particle Cannon Uses Some Blue Effects](/commy2/zerohour/issues/123)
+- [Detached Floating Object Orbits Avenger Model When Moving](/commy2/zerohour/issues/38)
+- [Chem Suit Rangers Are Missing Hit Effects](/commy2/zerohour/issues/76)
+- [Cargo Planes With Countermeasures Are Missing Hit Effects](/commy2/zerohour/issues/106)
+- [Laser General Humvee Has Duplicated Infantry Enter And Exit Sound Effect](/commy2/zerohour/issues/65)
+- [Damaged And Non-Vanilla USA Sentry Drones Missing Their Move Start Sounds](/commy2/zerohour/issues/69)
+- [Non-Vanilla USA Microwave Tanks Use Humvee Move Start Sounds](/commy2/zerohour/issues/72)
+- [Non-Vanilla USA Fire Bases Use Patriot Sound Effect](/commy2/zerohour/issues/89)
+- [Heroic Pathfinders Don't Use Red Tracers](/commy2/zerohour/issues/5)
+- [Mini-Gunner Has Broken Sound And Fire Animation When Aiming At Airborne Targets](/commy2/zerohour/issues/6)
+- [Vanilla China Outposts Missing Detection Effect](/commy2/zerohour/issues/93)
+- [Vanilla China Troop Crawlers Missing Detection Effect](/commy2/zerohour/issues/96)
+- [Tracer Emerges Below Jarmen Kell When Using Sniper Attack](/commy2/zerohour/issues/137)
+- [Heroic Jarmen Kell Has Red Tracer For Sniper Attack But Not For Normal Attack](/commy2/zerohour/issues/5)
+- [Jarmen Kell On A Bike Lacks Muzzle Flash Effect When Using Sniper Attack](/commy2/zerohour/issues/178)
+- [Vanilla GLA Combat Bike Has Duplicated Death Scream](/commy2/zerohour/issues/55)
+- [Vanilla GLA Battle Bus Missing Sound Effect When Power Sliding](/commy2/zerohour/issues/180)
+- [Saboteur Body Disappears From Destroyed Combat Bike](/commy2/zerohour/issues/56)
+- [Demo General Rebel Lacks Voice Line When Targetting Building With Booby Trap](/commy2/zerohour/issues/177)
+- [Demo General Jarmen Kell Repeats Voice Line When Planting Timed Demo Charge](/commy2/zerohour/issues/23)
+- [Demo General Anthrax Bomb Creates Upgraded Blue Poison Cloud](/commy2/zerohour/issues/149)
+- [Demo General Infantry Play Terrorist Sound Effect When Killed](/commy2/zerohour/issues/49)
+- [Demo General Vehicle Destruction Effect Glitches](/commy2/zerohour/issues/50)
+- [Demo General Worker On Bike Missing Demo Generals Bike Destruction Effect](/commy2/zerohour/issues/51)
+- [Demo General Rocket Buggy Loses Red Missile Detonation Effect After Buggy Ammo Upgrade](/commy2/zerohour/issues/20)
+- [Stealth General Saboteur Uses Rebel Death Scream](/commy2/zerohour/issues/111)
+- [Toxin Shells Lose Projectile Explosion Effect After Anthrax Beta Upgrade](/commy2/zerohour/issues/14)
+- [Gamma Toxin Streams Create Green Particles When Clearing Buildings](/commy2/zerohour/issues/15)
+- [Scud Storm Always Creates Green Particles When Firing](/commy2/zerohour/issues/11)
+- [Stinger Site Lacks Muzzle Flash And Recoil Animation When Targeting Airborne Targets](/commy2/zerohour/issues/175)
 
 ### Portrait And Upgrade Icon Fixes
 
@@ -185,7 +184,6 @@ The game's called "Zero Hour", because everything was put together at the last m
 - [Infantry General Gattling Tank Listed Under Tank General In World Builder](/commy2/zerohour/issues/40)
 - [Infantry General Gattling Tanks Start As Veteran](/commy2/zerohour/issues/97)
 - [Tank General Air Field Listed Under Vanilla China In World Builder](/commy2/zerohour/issues/39)
-- [Non-vanilla USA Hellfire Drones Use Scout Drone Model](/commy2/zerohour/issues/75)
 
 ### Minor Code Cleanup
 
@@ -255,7 +253,6 @@ The game's called "Zero Hour", because everything was put together at the last m
 - [Palace Does Use Its Day Model During The Night](/commy2/zerohour/issues/166)
 
 </details>
-
 
 <details><summary>USA05 Toxin General</summary>
 
@@ -356,6 +353,8 @@ The game's called "Zero Hour", because everything was put together at the last m
 
 <details><summary>Miscellaneous Other</summary>
 
+- [Non-Vanilla USA Pilots Are Missing Voice Lines When Garrisoning Buildings](/commy2/zerohour/issues/77)
+- [Non-Vanilla USA Hellfire Drones Use Scout Drone Model](/commy2/zerohour/issues/75)
 - [Some Single Player Only Combat Bike Variants Do Not Use The Correct Rider Animations, Voice Lines And Sound Effects](/commy2/zerohour/issues/57)
 
 </details>
