@@ -30,7 +30,7 @@ The game's called "Zero Hour", because everything was put together at the last m
 
 ### Unit AI Fixes
 
-- [Flashbangs Couldn't Target Stinger Sites](/commy2/zerohour/issues/113)
+- [Flashbangs Fail To Target Stinger Sites](/commy2/zerohour/issues/113)
 - [Humvees Without TOW Missiles Upgrade Freeze When Attack Moving Into Airborne Targets](/commy2/zerohour/issues/173)
 - [Avenger Turns Chassis When Turret Is Aiming At Airborne Target](/commy2/zerohour/issues/74)
 - [Non-Vanilla USA Avengers Attempt To Retaliate With Their Blue Laser](/commy2/zerohour/issues/31)
