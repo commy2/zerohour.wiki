@@ -49,24 +49,24 @@ The game's called "Zero Hour", because everything was put together at the last m
 
 ### Gameplay Relevant Bugfixes
 
-- Repair And Reinforcement Pads Reward XP When Killed
-- Crusader Tanks Receive Composite Armor Twice
-- Paladins And Microwaves Gain Slightly Less Than Intended From Composite Armor
-- Non-vanilla USA Avengers Benefit From Composite Armor
-- Air Force General Avenger Receives 30% More Damage From Jet Missiles
-- Battle Drones Gain Double The Intended Bonus From Drone Armor
-- King Raptor Missing Armor Bonus From Countermeasures Upgrade
-- Mini-Gunner Has Broken Squish Detection
-- Emperor Overlord Incompatible With Subliminal Messaging
-- Toxin RPG-Soldier Shoots Stinger Missiles
-- Demo General Terrorist Does Not Explode When Crushed, Burned Or Blown Up
-- Toxin General Terrorist Does Extra Damage Before Anthrax Gamma Upgrade
-- Veteran Quad Cannons Deal Less Damage When Scrapped
-- Car Bomb May Bug Out And Be Unable To Attack
-- Stealth General Fake Arms Dealer Missing Camo Netting Upgrade Icon
-- Camo-Netted Palace Not Revealed When Garrisoned Troops Fire
-- Anthrax Beta Upgrade Decreases Area Of Effect Of Small Poison Clouds
-- Anthrax Gamma Upgrade Does Not Increase Poison Cloud Damage As Intended
+- [Repair And Reinforcement Pads Reward XP When Killed](/commy2/zerohour/issues/128)
+- [Crusader Tanks Receive Composite Armor Twice](/commy2/zerohour/issues/62)
+- [Paladins And Microwaves Gain Slightly Less Than Intended From Composite Armor](/commy2/zerohour/issues/63)
+- [Non-vanilla USA Avengers Benefit From Composite Armor](/commy2/zerohour/issues/32)
+- [Air Force General Avenger Receives 30% More Damage From Jet Missiles](/commy2/zerohour/issues/33)
+- [Battle Drone Gains Double The Intended Bonus From Drone Armor](/commy2/zerohour/issues/64)
+- [King Raptor Missing Armor Bonus From Countermeasures Upgrade](/commy2/zerohour/issues/85)
+- [Mini-Gunner Has Broken Squish Detection](/commy2/zerohour/issues/7)
+- [Emperor Overlord Incompatible With Subliminal Messaging](/commy2/zerohour/issues/99)
+- [Toxin General RPG-Trooper Shoots Stinger Missiles](/commy2/zerohour/issues/141)
+- [Demo General Terrorist Does Not Explode When Crushed, Burned Or Blown Up](/commy2/zerohour/issues/28)
+- [Toxin General Terrorist Does Extra Damage Before Anthrax Gamma Upgrade](/commy2/zerohour/issues/17)
+- [Veteran Quad Cannons Deal Less Damage When Scrapped](/commy2/zerohour/issues/53)
+- [Car Bomb May Bug Out And Be Unable To Attack](/commy2/zerohour/issues/119)
+- [Stealth General Fake Arms Dealer Missing Camo Netting Upgrade Icon](/commy2/zerohour/issues/112)
+- [Camo-Netted Palace Not Revealed When Garrisoned Troops Fire](/commy2/zerohour/issues/9)
+- [Anthrax Beta Upgrade Decreases Area Of Effect Of Small Poison Clouds](/commy2/zerohour/issues/147)
+- [Anthrax Gamma Upgrade Does Not Increase Poison Cloud Damage As Intended](/commy2/zerohour/issues/148)
 
 ### Minor Gameplay Bugfixes
 
@@ -150,22 +150,22 @@ The game's called "Zero Hour", because everything was put together at the last m
 
 ### Portrait And Upgrade Icon Fixes
 
-- USA War Factory Displays Generic Tank On Button
-- Pilots Have Misleading Upgrade Icons (Chem Suits and Advanced Training)
-- Tomahawk Launchers Have Battle And Scout Drone Upgrade Icon Reversed
-- Chinook And Supply Center Swapped Supply Lines Upgrade Icon
-- Spectre Missing Portrait And Countermeasures Upgrade Icon
-- China Command Center Missing Radar Upgrade Icon
-- Infantry Tank Hunter Missing Patriotism Upgrade Icon
-- Nuke Battlemaster Uses Normal Battlemaster Button In War Factory
-- Vanilla China And Tank Helix Missing Napalm Bomb Upgrade Icon
-- Saboteur Uses Wrong Art For Sabotage Building-Ability
-- Fake Supply Stash Uses Portrait As Button
-- Emerging Sneak Attack Uses Tunnel Network Portrait
-- Anthrax Beta And Gamma Upgrade Icons Missing From Many Objects
-- Demo General Rebels Missing Booby Trap And Camouflage Upgrade Icons
-- Demo General Base Defenses Missing Demolitons Upgrade Icon
-- Demo General Combat Bike Uses Portrait Image As Button Art
+- [USA War Factory Displays Generic Tank On Button](/commy2/zerohour/issues/125)
+- [Pilots Have Misleading Upgrade Icons (Chem Suits and Advanced Training)](/commy2/zerohour/issues/107)
+- [Tomahawk Launchers Have Battle And Scout Drone Upgrade Icon Reversed](/commy2/zerohour/issues/37)
+- [Chinook And Supply Center Swapped Supply Lines Upgrade Icon](/commy2/zerohour/issues/108)
+- [Spectre Missing Portrait And Countermeasures Upgrade Icon](/commy2/zerohour/issues/81)
+- [China Command Center Missing Radar Upgrade Icon](/commy2/zerohour/issues/104)
+- [Infantry Tank Hunter Missing Patriotism Upgrade Icon](/commy2/zerohour/issues/102)
+- [Nuke Battlemaster Uses Normal Battlemaster Button In War Factory](/commy2/zerohour/issues/138)
+- [Vanilla China And Tank Helix Missing Napalm Bomb Upgrade Icon](/commy2/zerohour/issues/109)
+- [Saboteur Uses Wrong Art For Sabotage Building-Ability](/commy2/zerohour/issues/26)
+- [Fake Supply Stash Uses Portrait As Button](/commy2/zerohour/issues/185)
+- [Emerging Sneak Attack Uses Tunnel Network Portrait](/commy2/zerohour/issues/19)
+- [Anthrax Beta And Gamma Upgrade Icons Missing From Many Objects](/commy2/zerohour/issues/110)
+- [Demo General Rebels Missing Booby Trap And Camouflage Upgrade Icons](/commy2/zerohour/issues/117)
+- [Demo General Base Defenses Missing Demolitons Upgrade Icon](/commy2/zerohour/issues/41)
+- [Demo General Combat Bike Uses Portrait Image As Button Art](/commy2/zerohour/issues/130)
 
 ### Text And Tooltip Fixes
 
