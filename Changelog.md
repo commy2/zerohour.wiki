@@ -70,37 +70,37 @@ The game's called "Zero Hour", because everything was put together at the last m
 
 ### Minor Gameplay Bugfixes
 
-- Destroyed Particle Cannons Spawn Wrong Ranger Type
-- Paradrop Ability Spawns Wrong Ranger Type
-- Some Chinooks Collect Slower Than Others
-- Air Force General Chinook And Combat Chinook Have Different PDL Ranges
-- Air Force General MOAB B2-Bomber Countermeasures Evasion Rate Is 50% Instead Of 30%
-- Air Force General MOAB B2-Bomber Lacks Point Defense Laser
-- B2-Carpet Bomber Has Extremely Tight Turn Radius
-- Fire Base Shoots At Awkward Angle
-- Laser Turret Has 1 Extra Shot When Assisting Or Engaging Airborne Targets Than Intended
-- Vehicles Can Shoot Out Of Combat Chinooks
-- Aurora Alpha Fuel Air Explosion May Trigger Before Bomb Hits
-- Supply Truck Has Extremely Low Mass
-- Flashbangs Can Clear Mines
-- Early And Nuke Carpet Bomber Unavailable While Controlling Mixed Sub-Faction Command Centers
-- Tactical Nuke Mig Upgrade Not Buildable While Low On Power
-- Speaker Tower Sufficient For Player Survival
-- GLA Base Defense Hole Sufficient For Player Survival
-- Fake Command Centers Lose Sub-Faction Decal After Fortified Structures Upgrade
-- Vanilla GLA Hijacker And Saboteur Can Ride Toxin Generals Combat Bike
-- Jarmen Kell Can Snipe Landed Chinooks And Helixes
-- Crushing Marauder With Overlord Creates Indestructible Wreck
-- Demo General Battle Bus Is Deleted Without Dealing Damage When Suicided
-- Demo General Combat Bike With Demolitions Upgrade Deals No Damage When Destroyed By Gamma Poison
-- Demo General Scud Launcher With Demolitions Upgrade Deals Full Damage When Passively Destroyed
-- Demo RPG Troopers On A Combat Bike Fire Generic Missiles (No Red Smoke)
-- Toxin RPG Troopers On A Combat Bike Fire Generic Missiles (No Anthrax Trail)
-- Toxin Terrorist Without Anthrax Beta Upgrade Creates No Poison Cloud
-- Destroyed Toxin Tractor Always Creates Green Poison Cloud
-- Destroyed Scud Storm Always Creates Green Poison Cloud
-- Toxin Demo Trap Creates Poison Cloud Before It Explodes
-- Scud Storm Does Not Damage Itself
+- [Destroyed Particle Cannons Spawn Wrong Ranger Type](/commy2/zerohour/issues/60)
+- [Paradrop Ability Spawns Wrong Ranger Type](/commy2/zerohour/issues/122)
+- [Some Chinooks Collect Slower Than Others](/commy2/zerohour/issues/87)
+- [Air Force General Chinook And Combat Chinook Have Different PDL Scan Ranges](/commy2/zerohour/issues/88)
+- [Air Force General MOAB B2-Bomber Countermeasures Evasion Rate Is 50% Instead Of 30%](/commy2/zerohour/issues/83)
+- [Air Force General MOAB B2-Bomber Lacks Point Defense Laser](/commy2/zerohour/issues/84)
+- [B2-Carpet Bomber Has Extremely Tight Turn Radius](/commy2/zerohour/issues/82)
+- [Fire Base Shoots At Awkward Angle](/commy2/zerohour/issues/142)
+- [Laser Turret Has 1 Extra Shot When Assisting Or Engaging Airborne Targets Than Intended](/commy2/zerohour/issues/192)
+- [Vehicles Can Shoot Out Of Combat Chinooks](/commy2/zerohour/issues/120)
+- [Aurora Alpha Fuel Air Explosion May Trigger Before Bomb Hits](/commy2/zerohour/issues/127)
+- [Supply Truck Has Extremely Low Mass](/commy2/zerohour/issues/8)
+- [Flashbangs Can Clear Mines](/commy2/zerohour/issues/91)
+- [Early And Nuke Carpet Bomber Unavailable While Controlling Mixed Sub-Faction Command Centers](/commy2/zerohour/issues/115)
+- [Tactical Nuke Mig Upgrade Not Buildable While Low On Power](/commy2/zerohour/issues/116)
+- [Speaker Tower Sufficient For Player Survival](/commy2/zerohour/issues/92)
+- [GLA Base Defense Hole Sufficient For Player Survival](/commy2/zerohour/issues/29)
+- [Fake Command Centers Lose Sub-Faction Decal After Fortified Structures Upgrade](/commy2/zerohour/issues/154)
+- [Vanilla GLA Hijacker And Saboteur Can Ride Toxin Generals Combat Bike](/commy2/zerohour/issues/54)
+- [Jarmen Kell Can Snipe Landed Chinooks And Helixes](/commy2/zerohour/issues/90)
+- [Crushing Marauder With Overlord Creates Indestructible Wreck](/commy2/zerohour/issues/30)
+- [Demo General Battle Bus Is Deleted Without Dealing Damage When Suicided](/commy2/zerohour/issues/47)
+- [Demo General Combat Bike With Demolitions Upgrade Deals No Damage When Destroyed By Gamma Poison](/commy2/zerohour/issues/131)
+- [Demo General Scud Launcher With Demolitions Upgrade Deals Full Damage When Passively Destroyed](/commy2/zerohour/issues/48)
+- [Demo RPG Troopers On A Combat Bike Fire Generic Missiles (No Red Smoke)](/commy2/zerohour/issues/146)
+- [Toxin RPG Troopers On A Combat Bike Fire Generic Missiles (No Anthrax Trail)](/commy2/zerohour/issues/145)
+- [Toxin General Terrorist Without Anthrax Beta Upgrade Creates No Poison Cloud](/commy2/zerohour/issues/18)
+- [Destroyed Toxin Tractor Always Creates Green Poison Cloud](/commy2/zerohour/issues/13)
+- [Destroyed Scud Storm Always Creates Green Poison Cloud](/commy2/zerohour/issues/12)
+- [Toxin Demo Trap Creates Poison Cloud Before It Explodes](/commy2/zerohour/issues/16)
+- [Scud Storm Does Not Damage Itself](/commy2/zerohour/issues/27)
 
 ### Control Bar Command Button Fixes
 
