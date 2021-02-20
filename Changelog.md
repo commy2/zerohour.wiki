@@ -44,7 +44,7 @@ The game's called "Zero Hour", because everything was put together at the last m
 - [Demo Technical Has To Recenter Turret To Suicide](/commy2/zerohour/issues/46)
 - [Battle Bus With Passengers Freezes When Ordered To Attack Out Of Range Airborne Targets](/commy2/zerohour/issues/184)
 - [Battle Bus Turns Chassis When Loaded Troops Are Ordered To Engage Airborne Targets](/commy2/zerohour/issues/183)
-- [Stinger Site Automatically Engage Buildings](/commy2/zerohour/issues/176)
+- [Stinger Site Automatically Engages Buildings](/commy2/zerohour/issues/176)
 - [Dummy Weapons Cause Notifications And Hit Effects](/commy2/zerohour/issues/139)
 
 ### Gameplay Relevant Bugfixes
