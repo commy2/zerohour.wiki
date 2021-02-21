@@ -165,10 +165,10 @@ The game's called "Zero Hour", because everything was put together at the last m
 ### Portrait And Upgrade Icon Fixes
 
 - [USA War Factory Displays Generic Tank On Button](/commy2/zerohour/issues/125)
-- [Pilots Have Misleading Upgrade Icons (Chem Suits and Advanced Training)](/commy2/zerohour/issues/107)
+- [Pilots Have Misleading Upgrade Icons (Chem Suits And Advanced Training)](/commy2/zerohour/issues/107)
 - [Tomahawk Launchers Have Battle And Scout Drone Upgrade Icon Reversed](/commy2/zerohour/issues/37)
 - [Chinook And Supply Center Swapped Supply Lines Upgrade Icon](/commy2/zerohour/issues/108)
-- [Spectre Missing Portrait And Countermeasures Upgrade Icon](/commy2/zerohour/issues/81)
+- [Spectre Button, Portrait And Countermeasures Upgrade Icon](/commy2/zerohour/issues/81)
 - [China Command Center Missing Radar Upgrade Icon](/commy2/zerohour/issues/104)
 - [Infantry Tank Hunter Missing Patriotism Upgrade Icon](/commy2/zerohour/issues/102)
 - [Nuke Battlemaster Uses Normal Battlemaster Button In War Factory](/commy2/zerohour/issues/138)
