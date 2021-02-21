@@ -97,12 +97,12 @@ The game's called "Zero Hour", because everything was put together at the last m
 - [Demo General Battle Bus Is Deleted Without Dealing Damage When Suicided](/commy2/zerohour/issues/47)
 - [Demo General Combat Bike With Demolitions Upgrade Deals No Damage When Destroyed By Gamma Poison](/commy2/zerohour/issues/131)
 - [Demo General Scud Launcher With Demolitions Upgrade Deals Full Damage When Passively Destroyed](/commy2/zerohour/issues/48)
-- [Demo RPG Troopers On A Combat Bike Fire Generic Missiles (No Red Smoke)](/commy2/zerohour/issues/146)
-- [Toxin RPG Troopers On A Combat Bike Fire Generic Missiles (No Anthrax Trail)](/commy2/zerohour/issues/145)
+- [Demo General RPG Troopers On A Bike Fire Generic Missiles (No Red Smoke)](/commy2/zerohour/issues/146)
+- [Toxin General RPG Troopers On A Bike Fire Generic Missiles (No Anthrax Trail)](/commy2/zerohour/issues/145)
 - [Toxin General Terrorist Without Anthrax Beta Upgrade Creates No Poison Cloud](/commy2/zerohour/issues/18)
+- [Toxin General Demo Trap Creates Poison Cloud Before It Explodes](/commy2/zerohour/issues/16)
 - [Destroyed Toxin Tractor Always Creates Green Poison Cloud](/commy2/zerohour/issues/13)
 - [Destroyed Scud Storm Always Creates Green Poison Cloud](/commy2/zerohour/issues/12)
-- [Toxin Demo Trap Creates Poison Cloud Before It Explodes](/commy2/zerohour/issues/16)
 - [Scud Storm Does Not Damage Itself](/commy2/zerohour/issues/27)
 
 ### Control Bar Command Button Fixes
