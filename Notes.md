@@ -7,9 +7,7 @@
 - Why do tanks give double xp when killed compared to other vehicles?
 - Infantry stunned when leaving destroyed Outpost
 - Demo Scorp / Marauder no Toxin Shells
-
-
-
+- -
 - [Air Force General Gets Carpet Bomber At Rank 1](/commy2/zerohour/issues/200)
 - [Fire Bases Requires A Barracks Instead Of A Power Plant](/commy2/zerohour/issues/201)
 - [Uranium Shells Upgrade Makes Tanks Leave A Radiation Cloud](/commy2/zerohour/issues/151)
