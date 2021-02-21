@@ -9,7 +9,6 @@
 - Demo Terror Bike should do Red Cloud
 - SWG Aurora FAB Experience
 - Damaged Outpost smoke
-- Random Balance
 - -
 - Reveal Random Factions On Loading Screen
 - [Air Force General Gets Carpet Bomber At Rank 1](/commy2/zerohour/issues/200)
