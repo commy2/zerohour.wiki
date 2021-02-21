@@ -50,7 +50,7 @@ The game's called "Zero Hour", because everything was put together at the last m
 ### Gameplay Relevant Bugfixes
 
 - [Repair And Reinforcement Pads Reward XP When Killed](/commy2/zerohour/issues/128)
-- [Crusader Tanks Receive Composite Armor Twice](/commy2/zerohour/issues/62)
+- [Crusader And Laser Tanks Receive Composite Armor Health Bonus Twice](/commy2/zerohour/issues/62)
 - [Paladins And Microwave Tanks Gain Slightly Less Than Intended From Composite Armor](/commy2/zerohour/issues/63)
 - [Non-Vanilla USA Avengers Benefit From Composite Armor](/commy2/zerohour/issues/32)
 - [Air Force General Avenger Receives 30% More Damage From Jet Missiles](/commy2/zerohour/issues/33)
