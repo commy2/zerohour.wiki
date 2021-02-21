@@ -1,6 +1,5 @@
  ### Thoughts and some considered (rejected?) ideas
 
-- AFG Carpet Bomber at rank 3. 
 - AFG Generals Challenge can't use the Bomber in 1.04 anymore
 - Paladin sucks. Marauder got range 150 -> 170 in ZH to compensate. Paladin should get the same
 - Paladin sucks. PDL reload time is 1s. Avenger is 0.5s AND he has 2 of them. Buff Paladin 1000ms -> 750ms / 500ms ?
