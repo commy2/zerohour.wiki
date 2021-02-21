@@ -15,3 +15,6 @@
 - [Fire Bases Requires A Barracks Instead Of A Power Plant](/commy2/zerohour/issues/201)
 - [Uranium Shells Upgrade Makes Tanks Leave A Radiation Cloud](/commy2/zerohour/issues/151)
 - [Microwave Tank Is Now More Resistant To RPGs](/commy2/zerohour/issues/126)
+
+
+Avenger Turret Inconsistencies intention? 1.0 -> 1.4 changes 200 to 0 VisionRange from 200 to 0, but not for vanilla-Turret???
