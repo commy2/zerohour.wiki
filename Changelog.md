@@ -184,8 +184,8 @@ The game's called "Zero Hour", because everything was put together at the last m
 ### World Builder Category Fixes
 
 - [Spectre Hardpoints Listed Under Vanilla China In World Builder](/commy2/zerohour/issues/79)
+- [Infantry General Gattling Tank Starts As Veteran](/commy2/zerohour/issues/97)
 - [Infantry General Gattling Tank Listed Under Tank General In World Builder](/commy2/zerohour/issues/40)
-- [Infantry General Gattling Tanks Start As Veteran](/commy2/zerohour/issues/97)
 - [Tank General Air Field Listed Under Vanilla China In World Builder](/commy2/zerohour/issues/39)
 
 ### Minor Code Cleanup
