@@ -198,14 +198,10 @@ The game's called "Zero Hour", because everything was put together at the last m
 ### Changes That Are Not Bugfixes
 
 - Build-Times Are Now Displayed In All Tooltips
-- [Air Force General Gets Carpet Bomber At Rank 1](/commy2/zerohour/issues/200)
 - [Air Force General Can Now Build Stealth Fighters In Non-Air Force Air Fields](/commy2/zerohour/issues/196)
-- [Microwave Tank Is Now More Resistant To RPGs](/commy2/zerohour/issues/126)
-- [Aurora And Carpet Bomb Model Was Extremely Low Poly](/commy2/zerohour/issues/152)
-- [Fire Bases Requires A Barracks Instead Of A Power Plant](/commy2/zerohour/issues/201)
+- [Aurora And Carpet Bomb Uses More Detailed Model From Campaign](/commy2/zerohour/issues/152)
 - [Nuke General Can Now Build Nuke Launchers In Vanilla-China And Infantry General War Factories](/commy2/zerohour/issues/196)
 - [Overlord Now Takes 5 Slots Inside Helix (Up From 3)](/commy2/zerohour/issues/144)
-- [Uranium Shells Upgrade Makes Tanks Leave A Radiation Cloud](/commy2/zerohour/issues/151)
 - [Upgrading Mig Weapons Reduced Reload Time](/commy2/zerohour/issues/188)
 - [Speaker Tower Lacked Mine Upgrade](/commy2/zerohour/issues/101)
 - [Stealth General Can Now Build Hijackers In Vanilla-GLA Barracks](/commy2/zerohour/issues/196)
