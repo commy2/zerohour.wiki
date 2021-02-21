@@ -11,6 +11,7 @@
 - Damaged Outpost smoke
 - Random Balance
 - -
+- Reveal Random Factions On Loading Screen
 - [Air Force General Gets Carpet Bomber At Rank 1](/commy2/zerohour/issues/200)
 - [Fire Bases Requires A Barracks Instead Of A Power Plant](/commy2/zerohour/issues/201)
 - [Uranium Shells Upgrade Makes Tanks Leave A Radiation Cloud](/commy2/zerohour/issues/151)
