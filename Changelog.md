@@ -101,7 +101,7 @@ The game's called "Zero Hour", because everything was put together at the last m
 - [Toxin General RPG-Trooper On A Bike Fires Generic Missiles (No Anthrax Trail)](/commy2/zerohour/issues/145)
 - [Toxin General Terrorist Without Anthrax Beta Upgrade Creates No Poison Cloud](/commy2/zerohour/issues/18)
 - [Toxin General Demo Trap Creates Poison Cloud Before It Explodes](/commy2/zerohour/issues/16)
-- [Destroyed Heroic Toxin Tractor Spawns Green Poison Cloud Without Anthrax Beta Upgrade](/commy2/zerohour/issues/163)
+- [Destroyed Heroic Toxin Tractor Creates Green Poison Cloud Without Anthrax Beta Upgrade](/commy2/zerohour/issues/163)
 - [Destroyed Scud Storm Always Creates Green Poison Cloud](/commy2/zerohour/issues/12)
 - [Scud Storm Does Not Damage Itself](/commy2/zerohour/issues/27)
 
