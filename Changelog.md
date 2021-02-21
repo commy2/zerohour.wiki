@@ -23,7 +23,7 @@ The game's called "Zero Hour", because everything was put together at the last m
 -  ~~Selecting Troop Crawlers No Longer Shadows Guard Button~~
 -  [Selecting Troop Crawlers And Listening Outposts No Longer Shadows Evacuate Button](/commy2/zerohour/issues/66)
 -  [Terrorists And Terror Bikes Now Have Button To Suicide On The Spot](/commy2/zerohour/issues/161)
--  [GLA Buildings Now Also Create Scrap](/commy2/zerohour/issues/24)
+-  [GLA Buildings Now Also Create Scrap When They Destroy Enemy Vehicles](/commy2/zerohour/issues/24)
 -  [Hitting A Battle Bus In Hull Mode No Longer Causes The Screen To Shake](/commy2/zerohour/issues/114)
 -  [Selecting Different Demo General Units No Longer Shadows Suicide Ability](/commy2/zerohour/issues/43)
 -  [Demo General Terrorist And Bomb Trucks No Longer Shadow Suicide Ability](/commy2/zerohour/issues/44)
