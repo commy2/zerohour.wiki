@@ -170,7 +170,7 @@ The game's called "Zero Hour", because everything was put together at the last m
 - [Chinook And Supply Center Swapped Supply Lines Upgrade Icon](/commy2/zerohour/issues/108)
 - [Spectre Button, Portrait And Countermeasures Upgrade Icon](/commy2/zerohour/issues/81)
 - [China Command Center Missing Radar Upgrade Icon](/commy2/zerohour/issues/104)
-- [Infantry Tank Hunter Missing Patriotism Upgrade Icon](/commy2/zerohour/issues/102)
+- [Infantry General Tank Hunter Missing Patriotism Upgrade Icon](/commy2/zerohour/issues/102)
 - [Nuke Battlemaster Uses Normal Battlemaster Button In War Factory](/commy2/zerohour/issues/138)
 - [Vanilla China And Tank General Helix Missing Napalm Bomb Upgrade Icon](/commy2/zerohour/issues/109)
 - [Saboteur Uses Wrong Art For Sabotage Building-Ability](/commy2/zerohour/issues/26)
