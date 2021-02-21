@@ -55,7 +55,7 @@ The game's called "Zero Hour", because everything was put together at the last m
 - [Air Force General Avenger Receives 30% More Damage From Jet Missiles](/commy2/zerohour/issues/33)
 - [Battle Drone Gains Double The Intended Bonus From Drone Armor](/commy2/zerohour/issues/64)
 - [King Raptor Missing Armor Bonus From Countermeasures Upgrade](/commy2/zerohour/issues/85)
-- [Countermeasures Reduce AA Gun Damage By 37.5% Instead Of The Intended 25%](/commy2/zerohour/issues/199)
+- [Countermeasures Reduce Anti Air Gun Damage By 37.5% Instead Of The Intended 25%](/commy2/zerohour/issues/199)
 - [Mini-Gunner Has Broken Squish Detection](/commy2/zerohour/issues/7)
 - [Emperor Overlord Incompatible With Subliminal Messaging](/commy2/zerohour/issues/99)
 - [Toxin General RPG-Trooper Shoots Stinger Missiles](/commy2/zerohour/issues/141)
