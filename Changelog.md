@@ -347,7 +347,7 @@ The game's called "Zero Hour", because everything was put together at the last m
 - [Bunker Is Immune To Microwave Tanks](/commy2/zerohour/issues/52)
 - [Tunnel Network Is Constructed In 5 Seconds](/commy2/zerohour/issues/52)
 - [Propaganda Tower Is Lacking The Upgrade Icon For Subliminal Messaging](/commy2/zerohour/issues/52)
-- [Destroyed Buildings Spawn Wrong Ranger Type](/commy2/zerohour/issues/61)
+- [Destroyed American Buildings Spawn Wrong Ranger Type](/commy2/zerohour/issues/61)
 - [Scud Storm Cannot Upgrade Neutron Mines](/commy2/zerohour/issues/155)
 
 </details>
