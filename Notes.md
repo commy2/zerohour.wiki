@@ -18,3 +18,5 @@
 
 
 Avenger Turret Inconsistencies intention? 1.0 -> 1.4 changes 200 to 0 VisionRange from 200 to 0, but not for vanilla-Turret???
+- Replace Game Version With Mod Version In Options Menu
+- Show Build Times For All Units And Buildings
