@@ -39,7 +39,7 @@ The game's called "Zero Hour", because everything was put together at the last m
 - [Tank And Nuke General Outposts Fail To Attack Buildings When Ordered](/commy2/zerohour/issues/94)
 - [Overlord Turns Chassis When Gattling Cannon Is Aiming At Airborne Target](/commy2/zerohour/issues/100)
 - [Nuke Cannon May Change Target On Its Own While Unpacking](/commy2/zerohour/issues/179)
-- [Non-Vanilla China ECM Tank Automatically Engages Enemy Vehicles](/commy2/zerohour/issues/118)
+- [Non-Vanilla China ECM Tanks Automatically Engage Enemy Vehicles](/commy2/zerohour/issues/118)
 - [Helix With Gattling Gun Sometimes Fires At Airborne Targets](/commy2/zerohour/issues/140)
 - [Demo General Technical Has To Recenter Turret To Suicide](/commy2/zerohour/issues/46)
 - [Battle Bus With Passengers Freezes When Ordered To Attack Out Of Range Airborne Targets](/commy2/zerohour/issues/184)
