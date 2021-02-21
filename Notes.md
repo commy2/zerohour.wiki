@@ -6,3 +6,5 @@
 - Paladin sucks. PDL reload time is 1s. Avenger is 0.5s AND he has 2 of them. Buff Paladin 1000ms -> 750ms / 500ms ?
 - Why do tanks give double xp when killed compared to other vehicles?
 - Infantry stunned when leaving destroyed Outpost
+- Demo Scorp / Marauder no Toxin Shells
+- 
