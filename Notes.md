@@ -8,7 +8,9 @@
 - Demo Scorp / Marauder no Toxin Shells
 - Demo Terror Bike should do Red Cloud
 - SWG Aurora FAB Experience
-- Damaged Outpost smoke
+- Damaged Outpost smoke doesn't disappear, visible by enemy???
+- Loaded Helix cannot Order Airborne Targets
+- 
 - -
 - Reveal Random Factions On Loading Screen
 - [Air Force General Gets Carpet Bomber At Rank 1](/commy2/zerohour/issues/200)
