@@ -150,25 +150,6 @@ The game's called "Zero Hour", because everything was put together at the last m
 - [Scud Storm Always Creates Green Particles When Firing](/commy2/zerohour/issues/11)
 - [Stinger Site Lacks Muzzle Flash And Recoil Animation When Targeting Airborne Targets](/commy2/zerohour/issues/175)
 
-### Portrait And Upgrade Icon Fixes
-
-- [USA War Factory Displays Generic Tank On Button](/commy2/zerohour/issues/125)
-- [Pilots Have Misleading Upgrade Icons (Chem Suits and Advanced Training)](/commy2/zerohour/issues/107)
-- [Tomahawk Launchers Have Battle And Scout Drone Upgrade Icon Reversed](/commy2/zerohour/issues/37)
-- [Chinook And Supply Center Swapped Supply Lines Upgrade Icon](/commy2/zerohour/issues/108)
-- [Spectre Missing Portrait And Countermeasures Upgrade Icon](/commy2/zerohour/issues/81)
-- [China Command Center Missing Radar Upgrade Icon](/commy2/zerohour/issues/104)
-- [Infantry Tank Hunter Missing Patriotism Upgrade Icon](/commy2/zerohour/issues/102)
-- [Nuke Battlemaster Uses Normal Battlemaster Button In War Factory](/commy2/zerohour/issues/138)
-- [Vanilla China And Tank Helix Missing Napalm Bomb Upgrade Icon](/commy2/zerohour/issues/109)
-- [Saboteur Uses Wrong Art For Sabotage Building-Ability](/commy2/zerohour/issues/26)
-- [Fake Supply Stash Uses Portrait As Button](/commy2/zerohour/issues/185)
-- [Emerging Sneak Attack Uses Tunnel Network Portrait](/commy2/zerohour/issues/19)
-- [Anthrax Beta And Gamma Upgrade Icons Missing From Many Objects](/commy2/zerohour/issues/110)
-- [Demo General Rebels Missing Booby Trap And Camouflage Upgrade Icons](/commy2/zerohour/issues/117)
-- [Demo General Base Defenses Missing Demolitons Upgrade Icon](/commy2/zerohour/issues/41)
-- [Demo General Combat Bike Uses Portrait Image As Button Art](/commy2/zerohour/issues/130)
-
 ### Text And Tooltip Fixes
 
 - [Air Force General Name Misspelling](/commy2/zerohour/issues/59)
@@ -180,6 +161,25 @@ The game's called "Zero Hour", because everything was put together at the last m
 - [Demo Rebel Ambush Tooltip Claims Wrong Amounts Of Rebels](/commy2/zerohour/issues/21)
 - [Tox Rebel Ambush Tooltip Mentions Only Normal Rebels](/commy2/zerohour/issues/21)
 - [Boss Nationalism Upgrade Changes Tooltip After Land Mines Upgrade](/commy2/zerohour/issues/159)
+
+### Portrait And Upgrade Icon Fixes
+
+- [USA War Factory Displays Generic Tank On Button](/commy2/zerohour/issues/125)
+- [Pilots Have Misleading Upgrade Icons (Chem Suits and Advanced Training)](/commy2/zerohour/issues/107)
+- [Tomahawk Launchers Have Battle And Scout Drone Upgrade Icon Reversed](/commy2/zerohour/issues/37)
+- [Chinook And Supply Center Swapped Supply Lines Upgrade Icon](/commy2/zerohour/issues/108)
+- [Spectre Missing Portrait And Countermeasures Upgrade Icon](/commy2/zerohour/issues/81)
+- [China Command Center Missing Radar Upgrade Icon](/commy2/zerohour/issues/104)
+- [Infantry Tank Hunter Missing Patriotism Upgrade Icon](/commy2/zerohour/issues/102)
+- [Nuke Battlemaster Uses Normal Battlemaster Button In War Factory](/commy2/zerohour/issues/138)
+- [Vanilla China And Tank General Helix Missing Napalm Bomb Upgrade Icon](/commy2/zerohour/issues/109)
+- [Saboteur Uses Wrong Art For Sabotage Building-Ability](/commy2/zerohour/issues/26)
+- [Fake Supply Stash Uses Portrait As Button](/commy2/zerohour/issues/185)
+- [Emerging Sneak Attack Uses Tunnel Network Portrait](/commy2/zerohour/issues/19)
+- [Anthrax Beta And Gamma Upgrade Icons Missing From Many Objects](/commy2/zerohour/issues/110)
+- [Demo General Rebels Missing Booby Trap And Camouflage Upgrade Icons](/commy2/zerohour/issues/117)
+- [Demo General Base Defenses Missing Demolitons Upgrade Icon](/commy2/zerohour/issues/41)
+- [Demo General Combat Bike Uses Portrait Image As Button Art](/commy2/zerohour/issues/130)
 
 ### World Builder Category Fixes
 
