@@ -102,7 +102,6 @@ The game's called "Zero Hour", because everything was put together at the last m
 - [Toxin General Terrorist Without Anthrax Beta Upgrade Creates No Poison Cloud](/commy2/zerohour/issues/18)
 - [Toxin General Demo Trap Creates Poison Cloud Before It Explodes](/commy2/zerohour/issues/16)
 - [Destroyed Heroic Toxin Tractor Spawns Green Poison Cloud Without Anthrax Beta Upgrade](/commy2/zerohour/issues/163)
-- [Destroyed Toxin Tractor Always Creates Green Poison Cloud](/commy2/zerohour/issues/13)
 - [Destroyed Scud Storm Always Creates Green Poison Cloud](/commy2/zerohour/issues/12)
 - [Scud Storm Does Not Damage Itself](/commy2/zerohour/issues/27)
 
@@ -146,6 +145,7 @@ The game's called "Zero Hour", because everything was put together at the last m
 - [Demo General Worker On Bike Missing Demo Generals Bike Destruction Effect](/commy2/zerohour/issues/51)
 - [Demo General Rocket Buggy Loses Red Missile Detonation Effect After Buggy Ammo Upgrade](/commy2/zerohour/issues/20)
 - [Stealth General Saboteur Uses Rebel Death Scream](/commy2/zerohour/issues/111)
+- [Destroyed Toxin Tractor Always Creates Green Particles](/commy2/zerohour/issues/13)
 - [Toxin Shells Lose Projectile Explosion Effect After Anthrax Beta Upgrade](/commy2/zerohour/issues/14)
 - [Gamma Toxin Streams Create Green Particles When Clearing Buildings](/commy2/zerohour/issues/15)
 - [Scud Storm Always Creates Green Particles When Firing](/commy2/zerohour/issues/11)
