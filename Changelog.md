@@ -65,7 +65,6 @@ The game's called "Zero Hour", because everything was put together at the last m
 - [Veteran Quad Cannons Deal Less Damage When Scrapped](/commy2/zerohour/issues/53)
 - [Scrapping Up Marauders Twice Quadruples Their Rate Of Fire](/commy2/zerohour/issues/198)
 - [Car Bomb May Bug Out And Be Unable To Attack](/commy2/zerohour/issues/119)
-- [Stealth General Fake Arms Dealer Missing Camo Netting Upgrade Icon](/commy2/zerohour/issues/112)
 - [Camo-Netted Palace Not Revealed When Garrisoned Troops Fire](/commy2/zerohour/issues/9)
 - [Anthrax Beta Upgrade Decreases Area Of Effect Of Small Poison Clouds](/commy2/zerohour/issues/147)
 - [Anthrax Gamma Upgrade Does Not Increase Poison Cloud Damage As Intended](/commy2/zerohour/issues/148)
@@ -181,6 +180,7 @@ The game's called "Zero Hour", because everything was put together at the last m
 - [Demo General Rebels Missing Booby Trap And Camouflage Upgrade Icons](/commy2/zerohour/issues/117)
 - [Demo General Base Defenses Missing Demolitons Upgrade Icon](/commy2/zerohour/issues/41)
 - [Demo General Combat Bike Uses Portrait Image As Button Art](/commy2/zerohour/issues/130)
+- [Stealth General Fake Arms Dealer Missing Camo Netting Upgrade Icon](/commy2/zerohour/issues/112)
 
 ### World Builder Category Fixes
 
