@@ -28,7 +28,7 @@ The game's called "Zero Hour", because everything was put together at the last m
 -  [Selecting Different Demo General Units No Longer Shadows Suicide Ability](/commy2/zerohour/issues/43)
 -  [Demo General Terrorist And Bomb Trucks No Longer Shadow Suicide Ability](/commy2/zerohour/issues/44)
 
-### Unit AI Fixes
+### Fixed Unit AI Bugs
 
 - [Flashbangs Fail To Target Stinger Sites](/commy2/zerohour/issues/113)
 - [Humvees Without TOW Missiles Upgrade Freeze When Attack Moving Into Airborne Targets](/commy2/zerohour/issues/173)
@@ -46,7 +46,7 @@ The game's called "Zero Hour", because everything was put together at the last m
 - [Stinger Site Automatically Engages Buildings](/commy2/zerohour/issues/176)
 - [Dummy Weapons Cause Notifications And Hit Effects](/commy2/zerohour/issues/139)
 
-### Gameplay Relevant Bugfixes
+### Fixed Gameplay Relevant Bugs
 
 - [Repair And Reinforcement Pads Reward XP When Killed](/commy2/zerohour/issues/128)
 - [Crusader And Laser Tanks Receive Composite Armor Health Bonus Twice](/commy2/zerohour/issues/62)
@@ -70,7 +70,7 @@ The game's called "Zero Hour", because everything was put together at the last m
 - [Anthrax Beta Upgrade Decreases Area Of Effect Of Small Poison Clouds](/commy2/zerohour/issues/147)
 - [Anthrax Gamma Upgrade Does Not Increase Poison Cloud Damage As Intended](/commy2/zerohour/issues/148)
 
-### Minor Gameplay Bugfixes
+### Fixed Minor Gameplay Bugs
 
 - [Destroyed Particle Cannons Spawn Wrong Ranger Type](/commy2/zerohour/issues/60)
 - [Paradrop Ability Spawns Wrong Ranger Type](/commy2/zerohour/issues/122)
