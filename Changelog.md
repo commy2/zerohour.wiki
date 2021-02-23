@@ -20,7 +20,7 @@ The game's called "Zero Hour", because everything was put together at the last m
 -  [Selecting Raptors And Migs No Longer Shadows Guard Air Button](/commy2/zerohour/issues/132)
 -  [Reduced Lag When Patriot Batteries And Laser Turrets Data Link](/commy2/zerohour/issues/194)
 -  [Black Lotus No Longer Selected By Q-Shortcut](/commy2/zerohour/issues/190)
--  ~~Selecting Troop Crawlers No Longer Shadows Guard Button~~
+-  Selecting Troop Crawlers No Longer Shadows Guard Button
 -  [Selecting Troop Crawlers And Listening Outposts No Longer Shadows Evacuate Button](/commy2/zerohour/issues/66)
 -  [Terrorists And Terror Bikes Now Have Button To Suicide On The Spot](/commy2/zerohour/issues/161)
 -  [GLA Buildings Now Also Create Scrap When They Destroy Enemy Vehicles](/commy2/zerohour/issues/24)
