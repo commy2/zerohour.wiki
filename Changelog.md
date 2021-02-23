@@ -207,7 +207,7 @@ The game's called "Zero Hour", because everything was put together at the last m
 - [Nuke General Can Now Build Nuke Launchers In Vanilla-China And Infantry General War Factories](/commy2/zerohour/issues/196)
 - [Overlord Now Takes 5 Slots Inside Helix (Up From 3)](/commy2/zerohour/issues/144)
 - [Upgrading Mig Weapons No Longer Reduces Reload Time (4 sec instead of 8 sec -> 2 sec)](/commy2/zerohour/issues/188)
-- [Speaker Tower Lacked Mine Upgrade](/commy2/zerohour/issues/101)
+- [Speaker Tower Can Now Upgrade Mines](/commy2/zerohour/issues/101)
 - [Stealth General Can Now Build Hijackers In Vanilla-GLA Barracks](/commy2/zerohour/issues/196)
 
 ### Single Player Factions Only Bugfixes
