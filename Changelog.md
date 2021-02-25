@@ -97,7 +97,7 @@ The game's called "Zero Hour", because everything was put together at the last m
 - [Jarmen Kell Can Snipe Landed Chinooks And Helixes](/commy2/zerohour/issues/90)
 - [Crushing Marauder With Overlord Creates Indestructible Wreck](/commy2/zerohour/issues/30)
 - [Demo General Terror Bike Damages Allies Before Demolitions Upgrade](/commy2/zerohour/issues/208)
-- [Demo General Combat Bike With Demolitions Upgrade And Deals Full Damage When Destroyed Without Terrorist](/commy2/zerohour/issues/209)
+- [Demo General Combat Bike With Demolitions Upgrade Deals Full Damage When Destroyed Without Terrorist](/commy2/zerohour/issues/209)
 - [Demo General Combat Bike With Demolitions Upgrade Deals No Damage When Destroyed By Gamma Poison](/commy2/zerohour/issues/131)
 - [Demo General Scud Launcher With Demolitions Upgrade Deals Full Damage When Destroyed](/commy2/zerohour/issues/48)
 - [Demo General Battle Bus Is Deleted Without Dealing Damage When Suicided](/commy2/zerohour/issues/47)
