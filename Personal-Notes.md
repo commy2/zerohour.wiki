@@ -7,6 +7,7 @@
 - Infantry stunned when leaving destroyed Outpost
 - Demo Scorp / Marauder no Toxin Shells
 - Demo Terror Bike should do Red Cloud
+- Dropping the bike with Demolitions does extra damage
 - SWG Aurora FAB Experience
 - -
 - Reveal Random Factions On Loading Screen
