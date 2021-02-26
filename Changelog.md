@@ -190,7 +190,11 @@ The game's called "Zero Hour", because everything was put together at the last m
 
 ### World Builder Category Fixes
 
+- [All Bombs Listed Under USA In World Builder](/commy2/zerohour/issues/212)
 - [Spectre Hardpoints Listed Under Vanilla China In World Builder](/commy2/zerohour/issues/79)
+- [Air Force General Chinook Listed Under Vanilla USA In World Builder](/commy2/zerohour/issues/214)
+- [Laser General Hellfire Drone Listed Under Super Weapon General In World Builder](/commy2/zerohour/issues/213)
+- [Helix Wreck Props Listed Under USA In World Builder](/commy2/zerohour/issues/211)
 - [Infantry General Gattling Tank Starts As Veteran](/commy2/zerohour/issues/97)
 - [Infantry General Gattling Tank Listed Under Tank General In World Builder](/commy2/zerohour/issues/40)
 - [Tank General Air Field Listed Under Vanilla China In World Builder](/commy2/zerohour/issues/39)
@@ -364,5 +368,6 @@ The game's called "Zero Hour", because everything was put together at the last m
 - [Non-Vanilla USA Pilots Are Missing Voice Lines When Garrisoning Buildings](/commy2/zerohour/issues/77)
 - [Non-Vanilla USA Hellfire Drones Use Scout Drone Model](/commy2/zerohour/issues/75)
 - [Some Single Player Only Combat Bike Variants Do Not Use The Correct Rider Animations, Voice Lines And Sound Effects](/commy2/zerohour/issues/57)
+- [Weapons And Animations Broken On HiDef Scud Launcher](/commy2/zerohour/issues/210)
 
 </details>
