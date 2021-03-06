@@ -182,6 +182,7 @@ The game's called "Zero Hour", because everything was put together at the last m
 - [Saboteur Uses Wrong Art For Sabotage Building-Ability](/commy2/zerohour/issues/26)
 - [Fake Supply Stash Uses Portrait As Button](/commy2/zerohour/issues/185)
 - [Emerging Sneak Attack Uses Tunnel Network Portrait](/commy2/zerohour/issues/19)
+- [Scud Launchers Missing Upgrade Icon For AP Rockets](/commy2/zerohour/issues/217)
 - [Anthrax Beta And Gamma Upgrade Icons Missing From Many Objects](/commy2/zerohour/issues/110)
 - [Demo General Rebels Missing Booby Trap And Camouflage Upgrade Icons](/commy2/zerohour/issues/117)
 - [Demo General Base Defenses Missing Demolitons Upgrade Icon](/commy2/zerohour/issues/41)
