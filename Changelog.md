@@ -131,6 +131,7 @@ The game's called "Zero Hour", because everything was put together at the last m
 - [Chem Suit Rangers Are Missing Hit Effects](/commy2/zerohour/issues/76)
 - [Cargo Planes With Countermeasures Are Missing Hit Effects](/commy2/zerohour/issues/106)
 - [Laser General Humvee Has Duplicated Infantry Enter And Exit Sound Effect](/commy2/zerohour/issues/65)
+- [Sentry Drone Lacks Voice Line When Leaving Factory](/commy2/zerohour/issues/223)
 - [Damaged And Non-Vanilla USA Sentry Drones Missing Their Move Start Sounds](/commy2/zerohour/issues/69)
 - [Non-Vanilla USA Microwave Tanks Use Humvee Move Start Sounds](/commy2/zerohour/issues/72)
 - [Non-Vanilla USA Fire Bases Use Patriot Sound Effect](/commy2/zerohour/issues/89)
