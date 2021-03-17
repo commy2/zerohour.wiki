@@ -12,6 +12,7 @@ The game's called "Zero Hour", because everything was put together at the last m
 - [Stinger Site Can Double Fire](/commy2/zerohour/issues/174)
 - [Base Defense Scaffolds Set Off Demo Traps](/commy2/zerohour/issues/153)
 - [GPS Scrambled Rangers And Red Guards Remain Stealthed While Capturing Buildings](/commy2/zerohour/issues/143)
+- [Poison Fields Can Clear Enemy Poison Fields](/commy2/zerohour/issues/222)
 
 ### Quality Of Life Changes
 
@@ -30,6 +31,8 @@ The game's called "Zero Hour", because everything was put together at the last m
 
 ### Fixed Unit AI Bugs
 
+- [Units Sometimes Waste Shots On Poisoned Or Burned Infantry](/commy2/zerohour/issues/220)
+- [Units Sometimes Waste Shots On Destroyed Overlord Debris](/commy2/zerohour/issues/221)
 - [Flashbangs Fail To Target Stinger Sites](/commy2/zerohour/issues/113)
 - [Humvees Without TOW Missiles Upgrade Freeze When Attack Moving Into Airborne Targets](/commy2/zerohour/issues/173)
 - [Avenger Turns Chassis When Turret Is Aiming At Airborne Target](/commy2/zerohour/issues/74)
