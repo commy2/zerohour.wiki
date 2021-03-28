@@ -229,32 +229,32 @@ The game's called "Zero Hour", because everything was put together at the last m
 - [Speaker Tower Can Now Upgrade Mines](/commy2/zerohour/issues/101)
 - [Stealth General Can Now Build Hijackers In Vanilla-GLA Barracks](/commy2/zerohour/issues/196)
 - RPG-Trooper On Bike Deal +25% Damage
-Speed Up War Factory And China Command Center Door Animation Times
-Increase Emergency Repair Radius, Reduce Emergency Repair Cooldown, Make Emergency Repair Linger
-Reduce Experience Yield Of Tanks
-Increase Battle Master Movement Speed
-Make Uranium Shells Leave Radiation Puddles
-Buff Hackers
-Decrease Internet Center Price To $1000 (From $2500)
-Increase Internet Center Health By +60%
-Increase Propaganda Center Health And Make Speaker Tower Functional
-Move Air Force General Carpet Bomber To Rank 3
-Increase Air Force General Chinook And Combat Chinook Cost And Build-Time
-Decrease Vanilla Raptor Cost, Build-Time And Reload Time
-Decrease Stealth Fighter Cost, Build-Time And Reload Time
-Decrease Vanilla Comanche Cost
-Increase Paladin Range And PDL Speed
-Increase Battle Drone Speed And Damage, And Make It Repair Sooner
-Increase Pathfinder Build-Time From 10 Seconds To 15 Seconds
-Add 1 Second Aiming Delay To Pathfinder
-Increase Gattling Tank Flame Resistance
-Gattling Tank Does Not Slow Down When Damaged
-Gattling Tank Rate Of Fire And Veterancy Requirements And Bonuses
-Double Inferno Cannon Health
-Make Nuke Missiles Destroy GLA Holes
-Add 1 Second Reload To Jarmen Kell
-Reduce Rebel Ambush Rebel Count For Toxin And Demo General
-Set Anthrax Gamma Damage Bonus For Small Missiles To +20% (RPG-Trooper From +20%; Stinger Sites From +100% [+67% Vs Air])
+- Speed Up War Factory And China Command Center Door Animation Times
+- Increase Emergency Repair Radius, Reduce Emergency Repair Cooldown, Make Emergency Repair Linger
+- Reduce Experience Yield Of Tanks
+- Increase Battle Master Movement Speed
+- Make Uranium Shells Leave Radiation Puddles
+- Buff Hackers
+- Decrease Internet Center Price To $1000 (From $2500)
+- Increase Internet Center Health By +60%
+- Increase Propaganda Center Health And Make Speaker Tower Functional
+- Move Air Force General Carpet Bomber To Rank 3
+- Increase Air Force General Chinook And Combat Chinook Cost And Build-Time
+- Decrease Vanilla Raptor Cost, Build-Time And Reload Time
+- Decrease Stealth Fighter Cost, Build-Time And Reload Time
+- Decrease Vanilla Comanche Cost
+- Increase Paladin Range And PDL Speed
+- Increase Battle Drone Speed And Damage, And Make It Repair Sooner
+- Increase Pathfinder Build-Time From 10 Seconds To 15 Seconds
+- Add 1 Second Aiming Delay To Pathfinder
+- Increase Gattling Tank Flame Resistance
+- Gattling Tank Does Not Slow Down When Damaged
+- Gattling Tank Rate Of Fire And Veterancy Requirements And Bonuses
+- Double Inferno Cannon Health
+- Make Nuke Missiles Destroy GLA Holes
+- Add 1 Second Reload To Jarmen Kell
+- Reduce Rebel Ambush Rebel Count For Toxin And Demo General
+- Set Anthrax Gamma Damage Bonus For Small Missiles To +20% (RPG-Trooper From +20%; Stinger Sites From +100% [+67% Vs Air])
 
 
 ### Single Player Factions Only Bugfixes
