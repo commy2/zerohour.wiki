@@ -91,6 +91,7 @@ The game's called "Zero Hour", because everything was put together at the last m
 - [Aurora Alpha Fuel Air Explosion May Trigger Before Bomb Hits](/commy2/zerohour/issues/127)
 - [Supply Truck Has Extremely Low Mass](/commy2/zerohour/issues/8)
 - [Flashbangs Can Clear Mines](/commy2/zerohour/issues/91)
+- [Mixing Battle Masters From Different Sub-Factions Does Not Grant Horde Bonus](https://github.com/commy2/zerohour/issues/224)
 - [Early And Nuke Carpet Bomber Unavailable While Controlling Mixed Sub-Faction Command Centers](/commy2/zerohour/issues/115)
 - [Tactical Nuke Mig Upgrade Not Buildable While Low On Power](/commy2/zerohour/issues/116)
 - [Speaker Tower Sufficient For Player Survival](/commy2/zerohour/issues/92)
@@ -130,6 +131,7 @@ The game's called "Zero Hour", because everything was put together at the last m
 - [Detached Floating Object Orbits Avenger Model When Moving](/commy2/zerohour/issues/38)
 - [Chem Suit Rangers Are Missing Hit Effects](/commy2/zerohour/issues/76)
 - [Cargo Planes With Countermeasures Are Missing Hit Effects](/commy2/zerohour/issues/106)
+- [Spectre Loses Team Color When Shot Down](https://github.com/commy2/zerohour/issues/225)
 - [Laser General Humvee Has Duplicated Infantry Enter And Exit Sound Effect](/commy2/zerohour/issues/65)
 - [Sentry Drone Lacks Voice Line When Leaving Factory](/commy2/zerohour/issues/223)
 - [Damaged And Non-Vanilla USA Sentry Drones Missing Their Move Start Sounds](/commy2/zerohour/issues/69)
@@ -214,13 +216,19 @@ The game's called "Zero Hour", because everything was put together at the last m
 ### Changes That Are Not Bugfixes
 
 - Build-Times Are Now Displayed In All Tooltips
+- Sentry Drone Attack And Movement Mode Deploy Time Cut In Half
 - [Air Force General Can Now Build Stealth Fighters In Non-Air Force Air Fields](/commy2/zerohour/issues/196)
 - [Aurora And Carpet Bomb Uses More Detailed Model From Campaign](/commy2/zerohour/issues/152)
+- Paradrop Ability Spawns Missile Defenders And Pathfinders
+- Infantry General Paradrop Ability Spawns Tank Hunters And Hackers
 - [Nuke General Can Now Build Nuke Launchers In Vanilla-China And Infantry General War Factories](/commy2/zerohour/issues/196)
 - [Overlord Now Takes 5 Slots Inside Helix (Up From 3)](/commy2/zerohour/issues/144)
 - [Upgrading Mig Weapons No Longer Reduces Reload Time (4 sec instead of 8 sec -> 2 sec)](/commy2/zerohour/issues/188)
+- use The Unique Textures For The Nuke General Nuke Launcher And Helix
+- Half Research Time Of Helix Napalm And Nuke Bomb Upgrades
 - [Speaker Tower Can Now Upgrade Mines](/commy2/zerohour/issues/101)
 - [Stealth General Can Now Build Hijackers In Vanilla-GLA Barracks](/commy2/zerohour/issues/196)
+- RPG-Trooper On Bike Deal +25% Damage
 
 ### Single Player Factions Only Bugfixes
 
